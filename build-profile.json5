@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/wangboyang/.ohos/config/default_DragSort_DJQhQLEkK7xGcQw84f6pU1017tBHC6c7WZpynJ3asLk=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B2C67B0ADDDA9DF517B916880902DDCAC33F466412476B9ED45DDD9CF4F6CF5889D7A831C115E39",
+          "profile": "/Users/wangboyang/.ohos/config/default_DragSort_DJQhQLEkK7xGcQw84f6pU1017tBHC6c7WZpynJ3asLk=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/wangboyang/.ohos/config/default_DragSort_DJQhQLEkK7xGcQw84f6pU1017tBHC6c7WZpynJ3asLk=.p12",
+          "storePassword": "0000001BC4DC26C04E0791D222B2EB5A4108A4F3DA3174F847CAAFB91EEB3003BE33990B1847E9E060BB42"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "phone",
+      "srcPath": "./phone",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
